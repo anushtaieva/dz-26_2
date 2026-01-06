@@ -1,0 +1,22 @@
+@font-face {
+  font-family: "Neutraface2DispGreek";
+  src: url("./font_neutraface/Neutraface\ 2\ Disp\ Greek\ Inline.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Neutraface2DispGreekTitl";
+  src: url("./font_neutraface/Neutraface\ 2\ Disp\ Greek\ Titl.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Neutraface2DispGreekBold";
+  src: url("./font_neutraface/Neutraface\ 2\ Disp\ Greek\ Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
